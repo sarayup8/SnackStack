@@ -1,54 +1,43 @@
 # SnackStack
 
-SnackStack is a simple recipe discovery app that helps users quickly find meals. Users can shuffle through random recipes or search for specific dishes, then view detailed instructions and ingredients.
+SnackStack is a recipe discovery app that helps users quickly find meals. Users can shuffle through random recipes or search for specific dishes, view detailed ingredients and cooking instructions, and access YouTube video tutorials when available.
 
----
-
-## API + Tools Used
-
-- **API:** TheMealDB  
-- **Language:** Swift  
-- **Framework:** SwiftUI  
-- **Development:** Xcode  
-
----
-
-## Screenshots / Demo
-- Home Screen  
-- Search Screen  
-- Recipe Detail Screen 
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/a75333cf-1b21-4ddb-8327-3726e6600fa0" width="250"/>
-  <img src="https://github.com/user-attachments/assets/7ff1f649-bbcf-4731-9827-ebb084213686" width="250"/>
-  <img src="https://github.com/user-attachments/assets/e494a98e-75e7-4d64-a38a-507505bebcac" width="250"/>
-</p>
-
----
 ## Features
 
-- **Random Recipe Generator** - Tap “Shuffle” to get a new random meal  
+- **Random Recipe Generator:** Tap “Shuffle” to discover a new random meal.
+- **Search Functionality:** Search for recipes by name and sort by category.
+- **Detailed Recipe View:** View ingredients, measurements, and step-by-step cooking instructions.
+- **Video Tutorials:** Access YouTube cooking tutorials when available.
+- **Image Loading:** Uses `AsyncImage` to display recipe thumbnails.
+- **Live API Integration:** Fetches real-time recipe data from TheMealDB.
 
-- **Search Functionality** - Search for recipes by name + sort by category
+## Screenshots
 
-- **Detailed Recipe View** - View ingredients, measurements, and instructions  
+| Home Screen | Search Screen | Recipe Detail Screen |
+| :---: | :---: | :---: |
+| ![Home](SnackStack_images/home.png) | ![Search](SnackStack_images/search.png) | ![Recipe Detail](SnackStack_images/recipe-detail.png) |
 
-- **Image Loading**  - Uses `AsyncImage` to display recipe thumbnails  
+## Tech Stack
 
-- **Live API Integration** - Fetches real-time data from TheMealDB   
----
+- **Language:** Swift
+- **Framework:** SwiftUI
+- **Development Environment:** Xcode
+- **API:** TheMealDB
+- **Image Loading:** AsyncImage
 
-## Obstacles
+## Getting Started
 
-- The API temporarily went down, so I had to hardcode mock data to keep the app functional and continue development  
+1. Clone this repository.
+2. Open the project in Xcode.
+3. Select an iOS simulator or physical device.
+4. Build and run the application.
 
----
+## Development Challenges
+
+- TheMealDB API temporarily went down during development, so I used hardcoded mock data to keep the app functional and continue testing.
 
 ## Future Improvements
 
-- Add favorites / saved recipes  
-- Improve UI/UX design 
-- Add filters (cuisine, category, etc.)
-- Find more efficient API + remove hardcoding
-
----
+- Add the ability to save favorite recipes.
+- Improve the overall UI/UX design.
+- Expand filtering options by cuisine, ingredients, and category.
